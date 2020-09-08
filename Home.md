@@ -1,0 +1,1 @@
+https://learndjango.com/tutorials/django-allauth-tutorial
